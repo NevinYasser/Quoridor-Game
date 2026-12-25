@@ -1,0 +1,3 @@
+position(9), depth 3
+3.5: Move(kind='WALL', row=5, col=3, orientation='H')
+22: Move(kind='PAWN', row=3, col=2, orientation=None)
